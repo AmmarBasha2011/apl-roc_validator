@@ -1,0 +1,20 @@
+{
+  "name": "roc_validator",
+  "package": "roc-validator",
+  "version": "1.0.0",
+  "title": "مكتبة roc_validator للغة APL",
+  "description": "مكتبة rocrate_validator للغة APL. كلمات عربية للغة APL تلف حزمة rocrate_validator.",
+  "entry": "roc_validator_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "roc-validator"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "roc_validator"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-roc_validator"
+}
